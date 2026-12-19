@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these calibration SQL queries, synthetic contract tests, or tool-defect reproducers, please cite the archived Version 1.0.0 technical report or Concept DOI below."
+title: "Forensic Tool Calibration, Controlled Persistence Analysis, and Degraded-Evidence Reconstruction of a Multi-Site Clinical Oncology Ransomware Incident"
+type: report
+version: 1.0.0
+date-released: 2026-12-08
+license:
+  - CC-BY-4.0
+  - MIT
+doi: 10.5281/zenodo.25083852
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25083851
+    description: "Concept DOI representing all versions on Zenodo"
+  - type: other
+    value: "sha256:3885c83546a2c1a04c7633b1942686c1b608d502c8cf7f2ef0ea34ef2a2111cc"
+    description: "Frozen Custody Receipt SHA-256 (HEA1-Custody-Receipt-v1.0.json)"
+authors:
+  - name: "Independent Clinical DFIR Research Collective"
+    email: "Jeremiah3303@proton.me"
+repository-artifact: "https://zenodo.org/records/25083852"
+keywords:
+  - digital-forensics
+  - forensic-tool-calibration
+  - negative-controls
+  - duckdb
+  - autopsy
+  - sleuth-kit
+  - healthcare-cybersecurity
+  - stix-2-1
+  - mitre-attck
